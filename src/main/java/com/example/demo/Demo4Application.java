@@ -17,6 +17,7 @@ public class Demo4Application {
 
     @RequestMapping("/hello")
     public String hello(){
+        System.out.println("dev-login-这是新分支下的代码测试");
         return "hello";
     }
 
