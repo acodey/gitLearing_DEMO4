@@ -1,0 +1,23 @@
+server:
+  port: 8080 # 启动端口
+
+spring:
+  application:
+    name: demo4 # 项目名称
+
+  datasource:
+    # 这里的 demo_db 记得改成你实际创建的数据库名
+    url: jdbc:mysql://localhost:3306/demo4_db?serverTimezone=UTC&useUnicode=true&characterEncoding=utf-8
+    username: root
+    password: 1234 # 这里填你自己的数据库密码
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+mybatis:
+  configuration:
+    # 在控制台打印完整的 SQL 语句，方便你练习和调试
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+    # 开启驼峰命名转换（例如：数据库字段 student_id 会自动映射到 Java 的 studentId）
+    map-underscore-to-camel-case: true
+
+# 如果你以后要练习写复杂的 XML 映射文件，可以加上这行
+# mapper-locations: classpath:mapper/*.xml
